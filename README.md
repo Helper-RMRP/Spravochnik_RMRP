@@ -8,7 +8,7 @@
 
 **Актуальная версия:** 0.0.0
 
-[⬇️ Скачать RMRP_Arbat_Setup.exe](../../releases/latest)
+[⬇️ Скачать RMRP_Setup.exe](../../releases/latest)
 
 ## ✨ Возможности
 
